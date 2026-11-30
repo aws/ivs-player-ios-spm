@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AmazonIVSPlayer",
-            url: "https://player.live-video.net/1.59.0/AmazonIVSPlayer.xcframework.zip",
-            checksum: "fc8aa86145b7bd2da6bbe1b68b1a3a82f61106997c0704db04327493dc6108d6"
+            url: "https://player.live-video.net/1.60.0-rc.1/AmazonIVSPlayer.xcframework.zip",
+            checksum: "3354feb0af744d6d82f547f167ae99fb5012dda9ac9ed45b63b5d27553ff57d8"
         ),
     ]
 )
